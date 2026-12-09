@@ -1183,7 +1183,7 @@ document.querySelectorAll('[data-lava]').forEach((c) => {
     g.textAlign = 'center';
     g.fillStyle = 'rgba(251,248,243,.85)';
     g.font = 'italic 46px Broadsheet, Georgia, serif';
-    g.fillText('Mostralo all’ingresso', W / 2, Y + TH + 90);
+    g.fillText('Biglietto valido per 1 ingresso', W / 2, Y + TH + 90);
 
     // grana
     const n = document.createElement('canvas'); n.width = n.height = 256;
