@@ -992,6 +992,9 @@ document.querySelectorAll('[data-lava]').forEach((c) => {
       email: yes ? email : '',
       diet: yes ? form.diet.value.trim() : '',
       needs: yes ? form.needs.value.trim() : '',
+      // Sì/No facoltativi: su Notion la casella si spunta solo con "Sì"
+      shuttle: yes && form.querySelector('input[name="shuttle"]:checked')?.value === 'si',
+      openMic: yes && form.querySelector('input[name="openmic"]:checked')?.value === 'si',
     };
 
     submit.setAttribute('aria-busy', 'true');

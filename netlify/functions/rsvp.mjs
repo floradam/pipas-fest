@@ -20,6 +20,8 @@
 //   Restrizioni alimentari  Testo                 (nome con "aliment" o "restriz")
 //   Necessità               Testo                 (nome con "necess")
 //   Risposto il             Data                  (nome con "rispost", o l'unica data)
+//   Navetta                 Casella di controllo  (nome con "navett"; spuntata solo se "Sì")
+//   Open Mic                Casella di controllo  (nome con "open" o "mic"; spuntata solo se "Sì")
 // La colonna Gruppo non viene toccata.
 // =========================================================
 
@@ -36,6 +38,8 @@ function findColumns(props) {
     diet: pick('rich_text', (c) => c.n.includes('aliment') || c.n.includes('restriz')),
     needs: pick('rich_text', (c) => c.n.includes('necess')),
     at: pick('date', (c) => c.n.includes('rispost')) || pick('date'),
+    shuttle: pick('checkbox', (c) => c.n.includes('navett')),
+    openMic: pick('checkbox', (c) => c.n.includes('open') || c.n.includes('mic')),
   };
 }
 
@@ -84,7 +88,7 @@ export default async (req) => {
     console.error('Notion: mancano le colonne Nome o Partecipa', COL);
     return Response.json({ ok: false }, { status: 502 });
   }
-  const missing = ['email', 'diet', 'needs', 'at'].filter((k) => !COL[k]);
+  const missing = ['email', 'diet', 'needs', 'at', 'shuttle', 'openMic'].filter((k) => !COL[k]);
   if (missing.length) console.warn('Notion: colonne non trovate, salto', missing);
 
   const properties = { [COL.attending]: { select: { name: attending } } };
@@ -92,6 +96,9 @@ export default async (req) => {
   if (COL.diet) properties[COL.diet] = { rich_text: text(clip(body.diet)) };
   if (COL.needs) properties[COL.needs] = { rich_text: text(clip(body.needs)) };
   if (COL.at) properties[COL.at] = { date: { start: new Date().toISOString() } };
+  // chi non viene, o non risponde, resta con la casella vuota
+  if (COL.shuttle) properties[COL.shuttle] = { checkbox: attending === 'Sì' && body.shuttle === true };
+  if (COL.openMic) properties[COL.openMic] = { checkbox: attending === 'Sì' && body.openMic === true };
 
   // 1. cerca l'invitato (confronto sul nome senza spazi in eccesso, maiuscole incluse)
   let pageId = null;

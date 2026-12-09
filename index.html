@@ -134,7 +134,7 @@
       <div class="wrap festival-grid">
         <header class="section-head reveal">
           <h2>Non è solo un matrimonio.<br><em>È un festival.</em></h2>
-          <p class="lead">Niente pranzo infinito, niente tavolo degli over 60 che aspettano la torta. Pipas Fest è una giornata da festival vero: musica dal vivo, attività sparse, terra sotto le scarpe e il freschetto della sera. Si mangia, certo. Ma si balla di più.</p>
+          <p class="lead">Festeggiamo l’unione con un festival.<br>Invitarvi alla nostra unione civile non ci bastava, infatti abbiamo messo su un vero e proprio evento.<br>Il Pipas Fest è musica, giochi, natura e arte.</p>
         </header>
 
         <!-- binario di scroll: la pila resta ferma e le carte passano scorrendo -->
@@ -316,8 +316,11 @@
 
       <div class="wrap narrow reveal">
         <h2>Regalo!</h2>
-        <p>Non è un matrimonio tradizionale, quindi non ci aspettiamo regali tradizionali: niente lista nozze, servizio di piatti o cifre spropositate.</p>
-        <p>Il regalo più grande è avervi lì a ballare con noi. Ma se vi va di farci felici due volte: per la luna di miele sogniamo la <strong>Cina</strong>. Potete contribuire al viaggio con un bonifico.</p>
+        <p>Questo evento è lontano anni luce da un matrimonio tradizionale, quindi non ci aspettiamo regali tradizionali: niente lista nozze, servizio di piatti o cifre spropositate.</p>
+        <p>L’evento che abbiamo creato è volutamente semplice e spartano, ve lo garantiamo.<br>Ci teniamo davvero tanto a non essere un intralcio o un motivo di preoccupazione economica.</p>
+        <p>È per questo che vi daremo un IBAN, ma abbiamo deciso di non voler sapere chi ha messo quanto.</p>
+        <p>Il regalo più grande è davvero avervi lì a gioire con noi.</p>
+        <p>E poi magari dopo andremo anche in <strong>Cina</strong>.</p>
 
         <div class="iban-box">
           <canvas class="lava" data-lava aria-hidden="true"></canvas>
@@ -377,8 +380,28 @@
               </div>
               <div class="field">
                 <label class="field-label" for="needs">Particolari necessità</label>
-                <textarea id="needs" name="needs" rows="2" maxlength="500" placeholder="Es. accesso senza scalini, un passaggio, il seggiolone…"></textarea>
+                <textarea id="needs" name="needs" rows="2" maxlength="500" placeholder="Es. accesso senza scalini, il seggiolone…"></textarea>
               </div>
+
+              <!-- Navetta e Open Mic: su Notion sono due checkbox, spuntate solo se "Sì" -->
+              <fieldset class="field choice" aria-describedby="shuttle-q">
+                <legend class="field-label">Navetta</legend>
+                <p class="choice-q" id="shuttle-q">Potrebbe servirti un passaggio in navetta da e per Napoli Centro?</p>
+                <div class="choice-row">
+                  <label class="choice-opt"><input type="radio" name="shuttle" value="si"><span>Sì</span></label>
+                  <label class="choice-opt"><input type="radio" name="shuttle" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="field choice" aria-describedby="openmic-q openmic-ps">
+                <legend class="field-label">Open mic</legend>
+                <p class="choice-q" id="openmic-q">Stiamo pensando a un momento con palco aperto per gli invitati! Niente di serio! Porta una lettura, una dedica al karaoke, uno strano talento o approfitta degli strumenti sul palco per suonare con altri invitati. Ti piacerebbe partecipare?</p>
+                <div class="choice-row">
+                  <label class="choice-opt"><input type="radio" name="openmic" value="si"><span>Sì</span></label>
+                  <label class="choice-opt"><input type="radio" name="openmic" value="no"><span>No</span></label>
+                </div>
+                <p class="field-help" id="openmic-ps">P.S. Puoi sempre cambiare idea: la scelta non è vincolante, basta farcelo sapere!</p>
+              </fieldset>
             </div>
 
             <button class="btn btn-primary rsvp-submit" type="submit"><span data-submit-label>Scarica il tuo biglietto</span></button>

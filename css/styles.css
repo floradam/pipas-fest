@@ -551,6 +551,8 @@ strong{font-weight:650}
 .field-label{font-weight:650;font-size:var(--fs-body);letter-spacing:.01em;padding:0}
 .field-help{margin:0;font-size:var(--fs-small);color:rgba(251,248,243,.7)}
 .field-help a{color:var(--amber);text-underline-offset:3px}
+/* domanda sotto il titolo di un gruppo Sì/No (Navetta, Open mic) */
+.choice-q{margin:0 0 .2rem;font-size:var(--fs-body);line-height:1.45;color:rgba(251,248,243,.88)}
 
 /* nome: campo con ricerca e lista di suggerimenti */
 .combo{position:relative;scroll-margin-top:84px}
