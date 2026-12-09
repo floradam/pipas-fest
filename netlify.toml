@@ -1,0 +1,9 @@
+# Pipas Fest: sito statico, niente npm.
+# La "build" copia solo i file pubblici in dist/, così .claude (token Notion,
+# log di prova), README e .git non finiscono mai online.
+# Queste impostazioni valgono più di quelle scritte nel pannello di Netlify.
+
+[build]
+  command = "rm -rf dist && mkdir dist && cp -R index.html css js assets dist/"
+  publish = "dist"
+  functions = "netlify/functions"

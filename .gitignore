@@ -1,0 +1,7 @@
+# Solo per lo sviluppo in locale: contiene il token Notion e i log di prova.
+.claude/
+
+# Cartella generata da Netlify a ogni pubblicazione.
+dist/
+
+.DS_Store
