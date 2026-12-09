@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pipas Fest//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pipas-fest-2027@pipasfest
+DTSTAMP:20261101T120000Z
+DTSTART:20270521T140000Z
+DTEND:20270522T000000Z
+SUMMARY:Pipas Fest 🌋
+LOCATION:Brandito's\, Torre del Greco (NA)
+DESCRIPTION:Pipas Fest · rito d'amore. Non è un matrimonio\, è un festiv
+ al: musica dal vivo\, attività\, terra sotto le scarpe. Dress code libero
+  a toni caldi. La sera rinfresca: porta qualcosa da mettere sopra.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pipas Fest tra una settimana! Toni caldi\, mi raccomando.
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

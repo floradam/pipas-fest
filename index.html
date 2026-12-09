@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pipas Fest · 21 maggio 2027</title>
+  <meta name="description" content="Pipas Fest: un rito d'amore in forma di festival. Brandito's, Torre del Greco, 21 maggio 2027. Musica, lava, toni caldi.">
+  <meta name="theme-color" content="#110806">
+  <meta property="og:title" content="Pipas Fest · rito d'amore">
+  <meta property="og:description" content="Non è un matrimonio. È un festival. 21.05.2027, Brandito's, Torre del Greco.">
+  <link rel="preload" href="assets/fonts/Broadsheet.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/DMSans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#noi">Salta al contenuto</a>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <canvas class="lava" data-lava aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <nav class="hero-top" aria-label="Principale">
+      <ul class="nav">
+        <li><a href="#noi">Noi</a></li>
+        <li><a href="#festival">Il festival</a></li>
+        <li><a href="#regalo">Regalo</a></li>
+        <li><a class="nav-cta" href="#rsvp">RSVP</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-center">
+      <h1 class="hero-logo">
+        <!-- stesso layout del file "Logo Matrimonio.svg": simbolo, titolo 120 e sottotitolo 60 -->
+        <svg viewBox="0 0 465.63 511.01" role="img" aria-label="Pipas Fest, rito d’amore">
+          <use href="#mark-path"/>
+          <text class="logo-title" x="6.59" y="422.23">Pipas Fest</text>
+          <text class="logo-sub" x="232.8" y="491.85" text-anchor="middle">rito d’amore</text>
+        </svg>
+      </h1>
+      <p class="hero-date"><time datetime="2027-05-21">21 · 05 · 2027</time></p>
+    </div>
+
+    <div class="hero-bottom">
+      <a class="scroll-hint" href="#noi"><span>scorri</span><i aria-hidden="true"></i></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ NOI ============ -->
+    <section class="noi" id="noi">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2>Quattro</h2>
+          <p class="lead">Gli anni che avevamo quando ci siamo conosciute. C’è chi ci conosce da una vita e chi da qualche anno, ma tutti ci avete sempre viste insieme.</p>
+        </header>
+
+        <ul class="flip-cards" role="list">
+        <li style="--rot:-3deg">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Carta 1 di 6: girala per vedere la foto">
+            <span class="flip-inner">
+              <span class="flip-face flip-front tone-red">
+                <span class="flip-num" aria-hidden="true">01</span>
+                <img src="assets/icons/icon-01.svg" alt="">
+              </span>
+              <span class="flip-face flip-back"><img src="assets/photos/deck-01.jpg" alt="Noi due da bambine, a quattro anni" style="object-position:25% 50%"></span>
+            </span>
+          </button>
+        </li>
+        <li style="--rot:2deg">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Carta 2 di 6: girala per vedere la foto">
+            <span class="flip-inner">
+              <span class="flip-face flip-front tone-black">
+                <span class="flip-num" aria-hidden="true">02</span>
+                <img src="assets/icons/icon-02.svg" alt="">
+              </span>
+              <span class="flip-face flip-back"><img src="assets/photos/deck-03.jpg" alt="Foto 2 della nostra storia"></span>
+            </span>
+          </button>
+        </li>
+        <li style="--rot:-1.5deg">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Carta 3 di 6: girala per vedere la foto">
+            <span class="flip-inner">
+              <span class="flip-face flip-front tone-orange">
+                <span class="flip-num" aria-hidden="true">03</span>
+                <img src="assets/icons/icon-03.svg" alt="">
+              </span>
+              <span class="flip-face flip-back"><img src="assets/photos/deck-04.jpg" alt="Foto 3 della nostra storia"></span>
+            </span>
+          </button>
+        </li>
+        <li style="--rot:3deg">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Carta 4 di 6: girala per vedere la foto">
+            <span class="flip-inner">
+              <span class="flip-face flip-front tone-red">
+                <span class="flip-num" aria-hidden="true">04</span>
+                <img src="assets/icons/icon-04.svg" alt="">
+              </span>
+              <span class="flip-face flip-back"><img src="assets/photos/deck-02.jpg" alt="Foto 4 della nostra storia" style="object-position:50% 100%"></span>
+            </span>
+          </button>
+        </li>
+        <li style="--rot:-2.5deg">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Carta 5 di 6: girala per vedere la foto">
+            <span class="flip-inner">
+              <span class="flip-face flip-front tone-black">
+                <span class="flip-num" aria-hidden="true">05</span>
+                <img src="assets/icons/icon-05.svg" alt="">
+              </span>
+              <span class="flip-face flip-back"><img src="assets/photos/deck-05.jpg" alt="Foto 5 della nostra storia"></span>
+            </span>
+          </button>
+        </li>
+        <li style="--rot:1.5deg">
+          <button class="flip" type="button" aria-pressed="false" aria-label="Carta 6 di 6: girala per vedere la foto">
+            <span class="flip-inner">
+              <span class="flip-face flip-front tone-orange">
+                <span class="flip-num" aria-hidden="true">06</span>
+                <img src="assets/icons/icon-06.svg" alt="">
+              </span>
+              <span class="flip-face flip-back"><img src="assets/photos/deck-06.jpg" alt="Foto 6 della nostra storia" style="object-position:60% 50%"></span>
+            </span>
+          </button>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ IL FESTIVAL ============ -->
+    <section class="festival" id="festival">
+
+      <div class="wrap festival-grid">
+        <header class="section-head reveal">
+          <h2>Non è solo un matrimonio.<br><em>È un festival.</em></h2>
+          <p class="lead">Niente pranzo infinito, niente tavolo degli over 60 che aspettano la torta. Pipas Fest è una giornata da festival vero: musica dal vivo, attività sparse, terra sotto le scarpe e il freschetto della sera. Si mangia, certo. Ma si balla di più.</p>
+        </header>
+
+        <!-- binario di scroll: la pila resta ferma e le carte passano scorrendo -->
+        <div class="pass-track">
+        <div class="pass-deck">
+          <div class="pass-stack" tabindex="0" role="region" aria-roledescription="carosello" aria-label="Dettagli del festival: usa le frecce per sfogliare">
+
+            <article class="pass" data-k="0" style="--er:-14deg">
+              <div class="pass-card tone-red">
+                <header class="pass-top"><span>Data</span></header>
+                <svg class="pass-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+                <h3>Venerdì<br>21 maggio 2027</h3>
+                <p class="pass-body">Si parte nel pomeriggio e si finisce quando finisce. La line-up è lunga.</p>
+                <p class="countdown" data-countdown="2027-05-21T16:00:00+02:00">
+                  <span class="countdown-num">—</span>
+                  <span class="countdown-lbl">giorni al festival</span>
+                </p>
+                <div class="pass-actions">
+                  <a class="pass-btn" href="assets/pipas-fest.ics"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Salva nel calendario</a>
+                  <a class="pass-alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pipas%20Fest&dates=20270521T140000Z%2F20270522T000000Z&details=Pipas%20Fest%20%C2%B7%20rito%20d%27amore.%20Non%20%C3%A8%20un%20matrimonio%2C%20%C3%A8%20un%20festival%3A%20musica%20dal%20vivo%2C%20attivit%C3%A0%2C%20terra%20sotto%20le%20scarpe.%20Dress%20code%20libero%20a%20toni%20caldi.%20La%20sera%20rinfresca%3A%20porta%20qualcosa%20da%20mettere%20sopra.&location=Brandito%27s%2C%20Torre%20del%20Greco%20%28NA%29" target="_blank" rel="noopener">oppure su Google Calendar</a>
+                </div>
+              <footer class="pass-stub" aria-hidden="true">
+                <span class="barcode"></span>
+                <span>rito d’amore · 1/3</span>
+              </footer>
+              </div>
+            </article>
+
+            <article class="pass" data-k="1" style="--er:10deg">
+              <div class="pass-card tone-orange">
+                <header class="pass-top"><span>Luogo</span></header>
+                <svg class="pass-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <h3>Brandito’s,<br>Torre del Greco</h3>
+                <p class="pass-body">Un camping sulle pendici del Vesuvio: tutto all’aperto, sulla terra lavica. Scarpe comode: il terreno è quello vero.</p>
+                <div class="pass-actions">
+                  <a class="pass-btn" href="https://www.google.com/maps/search/?api=1&query=Brandito%27s%20Torre%20del%20Greco" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>Apri su Google Maps</a>
+                </div>
+              <footer class="pass-stub" aria-hidden="true">
+                <span class="barcode"></span>
+                <span>rito d’amore · 2/3</span>
+              </footer>
+              </div>
+            </article>
+
+            <article class="pass" data-k="2" style="--er:-6deg">
+              <div class="pass-card tone-amber">
+                <header class="pass-top"><span>Dress code</span></header>
+                <svg class="pass-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4.4 0 7-2.9 7-6.6 0-3.3-2.2-5.2-3.6-7.4-.5 1.6-1.4 2.6-2.4 3.1C13 8.3 12.4 5.4 10 3c.3 3.2-1.5 4.8-3 6.8C5.7 11.5 5 13.3 5 15.4 5 19.1 7.6 22 12 22z"/><path d="M12 22c-1.9 0-3-1.4-3-3 0-1.9 1.6-2.6 3-4.6 1.4 2 3 2.7 3 4.6 0 1.6-1.1 3-3 3z"/></svg>
+                <h3>Libero,<br>ma a toni caldi</h3>
+                <p class="pass-body">Libero e comodo, niente cerimonia. Un solo suggerimento: <strong>toni caldi</strong>, per accompagnare la lava.</p>
+                <ul class="swatches" aria-label="Toni caldi suggeriti">
+                  <li style="--c:#b7282e"></li>
+                  <li style="--c:#ed6d3d"></li>
+                  <li style="--c:#f4a259"></li>
+                  <li style="--c:#8c3a1f"></li>
+                  <li style="--c:#e3c49a"></li>
+                </ul>
+                <div class="pass-actions">
+                  <button class="pass-btn" type="button" data-save-palette><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Salva la palette</span></button>
+                </div>
+              <footer class="pass-stub" aria-hidden="true">
+                <span class="barcode"></span>
+                <span>rito d’amore · 3/3</span>
+              </footer>
+              </div>
+            </article>
+          </div>
+
+          <div class="pass-controls">
+            <button class="pass-arrow" type="button" data-dir="-1" aria-label="Carta precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <p class="pass-count" aria-live="polite"><span data-pass-index>01</span> / 03</p>
+            <button class="pass-arrow" type="button" data-dir="1" aria-label="Carta successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <p class="pass-hint" aria-hidden="true">continua a scorrere <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></p>
+        </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============ LINE-UP ============ -->
+    <section class="lineup-section" id="lineup">
+      <canvas class="lava" data-lava data-lava-variant="magma" aria-hidden="true"></canvas>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="embers" aria-hidden="true"></div>
+
+      <div class="wrap">
+        <div class="lineup-wrap">
+          <div class="lineup">
+            <h2 class="lineup-title reveal">Line-up</h2>
+            <ol class="lineup-list">
+            <li class="slot reveal" style="--d:0.00s">
+              <p class="slot-time"><time datetime="2027-05-21T16:00">16:00</time></p>
+              <p class="slot-name">Inizio e benvenuto</p>
+            </li>
+            <li class="slot reveal is-key" style="--d:0.06s">
+              <p class="slot-time"><time datetime="2027-05-21T17:00">17:00</time></p>
+              <p class="slot-name">Rito<span class="slot-heart" aria-hidden="true">♥</span></p>
+            </li>
+            <li class="slot reveal is-secret" style="--d:0.12s">
+              <p class="slot-time"><time datetime="2027-05-21T17:30">17:30</time></p>
+              <p class="slot-name"><span class="slot-kind">Inizio attività</span><span class="secret"><span class="redacted" aria-hidden="true"><i style="--w:7ch"></i><i style="--w:5ch"></i></span><button class="stamp" type="button" aria-label="Attività: top secret, lo scoprirai il 21 maggio">Top secret</button></span></p>
+            </li>
+            <li class="slot reveal" style="--d:0.18s">
+              <p class="slot-time"><time datetime="2027-05-21T19:00">19:00</time></p>
+              <p class="slot-name">Apertura buffet</p>
+            </li>
+            <li class="slot reveal is-secret" style="--d:0.24s">
+              <p class="slot-time"><time datetime="2027-05-21T21:00">21:00</time></p>
+              <p class="slot-name"><span class="secret"><span class="redacted" aria-hidden="true"><i style="--w:9ch"></i></span><button class="stamp" type="button" aria-label="Top secret, lo scoprirai il 21 maggio">Top secret</button></span></p>
+            </li>
+            <li class="slot reveal" style="--d:0.30s">
+              <p class="slot-time"><time datetime="2027-05-21T22:30">22:30</time></p>
+              <p class="slot-name">Torta e dolci</p>
+            </li>
+            <li class="slot reveal" style="--d:0.36s">
+              <p class="slot-time"><time datetime="2027-05-21T23:00">23:00</time></p>
+              <p class="slot-name">After party</p>
+            </li>
+            </ol>
+          </div>
+
+          <aside class="know reveal" aria-labelledby="know-title">
+            <h3 id="know-title">Cosa devi sapere</h3>
+            <ul class="know-list">
+              <li class="know-item">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17V8.5l4.2 1.6 2.8-2.6 2.6 3.6c1.4 1.9 3.6 2.5 6.2 3 1.6.3 3.2 1.3 3.2 2.9v1H2.5z"/><path d="M2.5 14.5h19M8 11.2l1.4 1.3M10.4 10.2l1.4 1.3"/></svg>
+                <strong>Scarpe comode</strong>
+                <span>Il terreno è quello vero.</span>
+              </li>
+              <li class="know-item know-item--wide">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5C4.5 11 9.5 5 20 4c-.6 10.5-6.5 15.5-15.5 15.5z"/><path d="M4.5 19.5 14 10M9.6 14.4H13M11.8 12.2V8.8"/></svg>
+                <strong>Rispetta il posto</strong>
+                <span>Niente cicche a terra, rami strappati o attrezzatura rotta per un bicchiere di troppo.</span>
+              </li>
+              <li class="know-item">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3 5.5 5 2.5 10l2.6 2.2L7 11v10h10V11l1.9 1.2 2.6-2.2-3-5L15 3"/><path d="M9 3l3 4 3-4M12 7v14M9.5 15.5h-1M15.5 15.5h-1"/></svg>
+                <strong>Giacchetto</strong>
+                <span>In altura la sera rinfresca.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BANNER LINE-UP ============ -->
+    <a class="banner" id="lineup-banner" href="#lineup" aria-label="Stay tuned: dettagli in arrivo">
+      <div class="marquee" aria-hidden="true">
+        <span class="marquee-track">
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+        </span>
+        <span class="marquee-track">
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+          <span>Stay tuned</span><i>✦</i>
+          <span>dettagli in arrivo</span><i>✦</i>
+        </span>
+      </div>
+    </a>
+
+    <!-- ============ REGALO ============ -->
+    <section class="regalo" id="regalo">
+      <figure class="regalo-photo">
+        <!-- su telefono (4:5) l'inquadratura si sposta sui visi -->
+        <img src="assets/photos/cina.jpg" alt="Noi due in Cina, vestite da saggi con lunghe barbe bianche" loading="lazy" style="object-position:63% 50%">
+      </figure>
+
+      <div class="wrap narrow reveal">
+        <h2>Regalo!</h2>
+        <p>Non è un matrimonio tradizionale, quindi non ci aspettiamo regali tradizionali: niente lista nozze, servizio di piatti o cifre spropositate.</p>
+        <p>Il regalo più grande è avervi lì a ballare con noi. Ma se vi va di farci felici due volte: per la luna di miele sogniamo la <strong>Cina</strong>. Potete contribuire al viaggio con un bonifico.</p>
+
+        <div class="iban-box">
+          <canvas class="lava" data-lava aria-hidden="true"></canvas>
+          <dl class="iban">
+            <div><dt>Intestato a</dt><dd data-iban-holder>Las Pipas</dd></div>
+            <div><dt>IBAN</dt><dd class="iban-code" data-iban>IT00 X000 0000 0000 0000 0000 000</dd></div>
+            <div><dt>Causale</dt><dd>Pipas Fest · luna di miele in Cina</dd></div>
+          </dl>
+          <button class="btn btn-ghost" type="button" data-copy-iban>Copia IBAN</button>
+        </div>
+        <p class="fine">Grazie. Vi manderemo una cartolina.</p>
+      </div>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section class="rsvp" id="rsvp">
+      <canvas class="lava lava-dark" data-lava data-lava-variant="dark" aria-hidden="true"></canvas>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="wrap narrow center reveal">
+        <h2>Allora, ci sei?</h2>
+        <p class="lead">Cerca il tuo nome, dicci se ci sarai e scarica il tuo biglietto d’ingresso. Ci metti due minuti.</p>
+
+        <!-- data-endpoint: indirizzo che salva la risposta su Notion (vedi README).
+             Se lo lasci vuoto il form genera solo il biglietto, senza salvare nulla. -->
+        <form class="rsvp-form" data-endpoint="/api/rsvp" novalidate>
+          <div class="field">
+            <label class="field-label" for="guest">Chi sei?</label>
+            <div class="combo">
+              <input id="guest" name="guest" type="text" role="combobox" placeholder="Scrivi il tuo nome"
+                autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="done"
+                aria-autocomplete="list" aria-expanded="false" aria-controls="guest-list" aria-describedby="guest-help">
+              <svg class="combo-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+              <ul id="guest-list" class="combo-list" role="listbox" aria-label="Invitati" hidden></ul>
+            </div>
+            <!-- WhatsApp: numeri con prefisso 39, senza + né spazi (Flora 393934526890, Francesca 393339583476) -->
+            <p class="field-help" id="guest-help">Non trovi il tuo nome? Scrivi su WhatsApp a <a href="https://wa.me/393934526890?text=Ciao%21%20Non%20trovo%20il%20mio%20nome%20nella%20lista%20del%20Pipas%20Fest" target="_blank" rel="noopener">Flora</a> o <a href="https://wa.me/393339583476?text=Ciao%21%20Non%20trovo%20il%20mio%20nome%20nella%20lista%20del%20Pipas%20Fest" target="_blank" rel="noopener">Francesca</a>.</p>
+          </div>
+
+          <div class="rsvp-details" hidden>
+            <fieldset class="field choice">
+              <legend class="field-label">Ci sarai?</legend>
+              <div class="choice-row">
+                <label class="choice-opt"><input type="radio" name="attending" value="si" required><span>Ci sarò! 🔥</span></label>
+                <label class="choice-opt"><input type="radio" name="attending" value="no"><span>Purtroppo no</span></label>
+              </div>
+            </fieldset>
+
+            <div class="when-yes">
+              <div class="field">
+                <label class="field-label" for="email">La tua email</label>
+                <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="200" placeholder="nome@esempio.it" aria-describedby="email-help">
+                <p class="field-help" id="email-help">Ti scriviamo solo per mandarti la scaletta e le novità del festival.</p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="diet">Restrizioni alimentari</label>
+                <textarea id="diet" name="diet" rows="2" maxlength="500" placeholder="Es. vegetariana, celiaca, niente frutta secca…"></textarea>
+              </div>
+              <div class="field">
+                <label class="field-label" for="needs">Particolari necessità</label>
+                <textarea id="needs" name="needs" rows="2" maxlength="500" placeholder="Es. accesso senza scalini, un passaggio, il seggiolone…"></textarea>
+              </div>
+            </div>
+
+            <button class="btn btn-primary rsvp-submit" type="submit"><span data-submit-label>Scarica il tuo biglietto</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <div class="ticket-result" hidden>
+          <img class="ticket-img" alt="">
+          <button class="btn btn-primary" type="button" data-save-ticket>Salva il biglietto</button>
+          <p class="field-help">Tienilo nel telefono: è il tuo ingresso al Pipas Fest.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <svg class="mark mark-small" viewBox="0 0 465.63 320" aria-hidden="true"><use href="#mark-path"/></svg>
+        <p class="footer-title">Pipas Fest</p>
+        <p class="footer-sub">rito d’amore</p>
+      </div>
+      <div class="footer-contacts">
+        <p class="eyebrow">Contatti</p>
+        <p>Domande, dubbi, allergie strane, voglia di suonare sul palco? Scrivi su WhatsApp a <a href="https://wa.me/393934526890?text=Ciao%21%20Ho%20una%20domanda%20sul%20Pipas%20Fest" target="_blank" rel="noopener">Flora</a> o <a href="https://wa.me/393339583476?text=Ciao%21%20Ho%20una%20domanda%20sul%20Pipas%20Fest" target="_blank" rel="noopener">Francesca</a>.</p>
+      </div>
+      <p class="footer-fine">21 maggio 2027 · Brandito’s, Torre del Greco · fatto con amore e un po’ di lava</p>
+    </div>
+  </footer>
+
+  <!-- logo mark path, reused via <use> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="mark-path" fill="currentColor" d="M447.73,35.53c-3.57-3.34-8.14-5.96-12.67-7.59-2.98-1.07-6.27-2.09-8.03-4.71-2.46-3.66-.82-8.63-1.69-12.96-1.42-7.05-9.63-11.08-16.76-10.14-7.13.94-13.21,5.53-18.48,10.43-1.9,1.77-3.88,3.67-6.41,4.26-5.33,1.25-9.87-3.62-13.95-7.27-7.94-7.09-21.52-10.49-28.18-.84-2.86,4.14-3.32,9.46-1.73,14.23,3.53,10.62,12.99,16.2,21.85,21.71,7.03,4.38,14.25,9.29,17.97,16.7,2.32,4.63,3.08,9.9,3.19,15.08.14,6.49-.9,13.46-5.29,18.24-2.63,2.86-6.21,4.65-9.7,6.37l-48.98,24.18c-1.9.94-4.18.98-6-.09-3.38-1.98-2.52-5.73-1.35-8.69,3.12-7.84,7.84-15.18,9.15-23.51,2.86-18.23-13.69-36.2-32.12-37.16-18.43-.95-35.79,13.05-41.29,30.67-1.44,4.6-2.16,9.66-.54,14.2,1.62,4.54,6.12,8.31,10.92,7.78,2.68-.29,5.21-1.84,8.25,1.55,2.47,2.76,3.01,6.66,1.37,9.97-2.36,4.78-7.55,7.35-12.38,9.6-13.51,6.28-27.02,12.56-40.54,18.84-9.08,4.22-18.42,8.51-28.41,9.22-9.99.71-20.93-2.91-26.17-11.45-5.24-8.53-2.01-21.95,7.54-24.95,2.59-.81,5.44-.86,7.86-2.11,4.88-2.52,6.25-8.92,5.8-14.4-1.77-21.46-26.07-37.91-46.65-31.57s-32.15,35.51-19.64,54.24c.64.95,1.16,1.99,1.4,3.11,1.19,5.39-2.33,6.76-5.45,7.81-28.99,9.74-59,18.3-84.14,35.71-6.53,4.52-13.58,10.46-15.57,18.53-2.1,8.52,9.62,7.84,14.53,5.72,12.2-5.29,23.18-13.04,35.14-18.85s25.63-9.68,38.54-6.48c1.92.48,3.88,1.15,5.25,2.58,3.37,3.49,1.64,9.25-.52,13.6-19.48,39.31-56.55,67.74-75.19,107.63-1.34,2.87-1.47,6.22-.04,9.05,3.52,6.99,12.49,4.55,18.51,1.02,32.46-19.03,52.57-54.43,85.09-73.6,2.07-1.22,4.38-2.04,6.78-2.12,8.34-.28,11.03,7.53,12.06,14.24,2.11,13.74.93,27.22-2.18,40.69-2.01,8.71-10.78,19.63-8.7,28.55.34,1.45,1.01,2.87,2.16,3.83,2.27,1.89,5.66,1.47,8.48.58,15.69-4.97,27.21-18.73,36.83-31.37,5.18-6.81,9.9-13.95,15.04-20.77,5.75-7.63,12.34-14.57,18.51-21.85,5.32-6.28,16.6-21.04,25.52-11.25,3.24,3.55,3.95,8.28,2.99,12.87-1.03,4.91-3.71,8.92-5.89,13.34-2.42,4.9-4.26,10.08-7,14.82-2.76,4.77-5.39,9.79-7.13,15.05-1.41,4.27-2.15,8.85-1.21,13.31.49,2.33,1.53,4.73,3.6,5.92,2.31,1.33,5.27.77,7.66-.41,22.06-10.87,30.57-33.92,43.84-52.97,1-1.44,2.8-2.2,4.5-1.75,4.03,1.06,1.9,6.56,1.74,9.39-.32,5.5-.33,11.05.48,16.51,1.04,6.97,3.51,13.84,8.09,19.23.96,1.13,2.17,2.04,3.59,2.47,9.19,2.8,7.67-17.12,8.51-21.82.92-5.17,2.11-11.85,6.65-15.18,4.87-3.58,11.12-4.95,16.92-3.23,14.63,4.34,7.89,22.84,8.75,33.8.22,2.83.88,5.74,3,7.8.86.84,1.95,1.45,3.13,1.65,3.75.64,6.26-2.63,7.44-5.85,1.34-3.66,1.63-7.64,3-11.28,4.96-13.2,20.29-14.6,32.41-14.8,11.27-.19,23.36-.47,32.87-6.51,1.67-1.06,3.27-2.38,4.15-4.16,1.97-4.01-.39-8.87-3.53-12.04-7.64-7.71-20.19-10.87-24.44-20.86-4.33-10.17,2.09-21.62-2.34-31.74-.22-.5-.5-1.03-1.01-1.21-.69-.26-1.41.23-1.97.7-8.21,6.92-9.42,17.61-16.55,25.13-6.5,6.86-15.84,2.99-25.27,3.71l-39.43,3c-1.95.15-3.92-.73-4.88-2.44-1.31-2.35-.57-5.33.27-7.92,9.07-28.12,22.84-50.4,42.16-72.76,4.14-4.8,8.97-9.71,15.86-9.41,3.52.15,6.75,2.32,7.72,5.71,2.16,7.49-8.06,11.91-6.98,19.29.27,1.86,1.47,3.53,3.26,4.09,2.2.68,3.81-.62,5.13-1.99,10.97-11.42,9.8-30.43,19.75-42.74,9.32-11.53,26.39-14.69,34.41-27.63,1.36-2.19,1.99-4.81,1.46-7.33-1.35-6.46-8.59-7.41-14.11-5.96-6.1,1.6-11.81,5.26-18.47,3.04-3.19-1.07-5.42-4.15-4.97-7.48.69-5.21,7.09-6.62,12.14-6.46,9.23.3,18.49,2.37,27.64,1.04,9.14-1.34,18.58-7.43,19.73-16.59.75-6-2.14-11.36-6.61-15.55ZM370.44,31.19l-.04.12c-.85,2.66-4.04,1.96-6,1.01-9.11-4.25-17.71-10.4-14.33-18.28,3.4-5.81,10.71-.61,14.44,2.86,4.13,4.05,7,8.5,5.93,14.29ZM136.08,98.35c-5.35-6.54-1.29-7.93,5.5-8.14,7.96-.03,18.78,2.49,20.97,10.87l.02.19c.41,3.92-4.39,4.53-7.34,4.35-6.82-.24-14.66-2.01-19.15-7.27ZM252.45,162.67c-3.36,22.97-35.08,62.36-65.32,75.85-2.03.82-4.57,2.09-6.68,1.54-2.23-.57-2.82-3.49-3.02-5.59-1.05-9.81-9.88-21.74-15.62-30.78-4.71-7.31-10.33-14.63-11.68-23.42-1.7-11.17,7.46-12.35,15.97-9.85,17.81,4.91,36.43,15.57,50.31,3.78,5.41-3.28,35.46-27.85,36.04-11.69v.15ZM268.18,87.93c-3.76-.69-4.27-4.29-2.65-7.23,4.67-10.01,18.34-11.47,28.92-6.42l.17.09c10.05,5.62-15.77,15.44-26.44,13.56ZM379.83,244.49c7.78-4.31,19.03-1.46,23.44,7.68l.06.15c2.79,8.23-24.82,7.96-26.78-3.04-.29-2.21,1.46-3.87,3.28-4.79ZM395.08,31.68c-10.55-1.13,2.76-16.99,6.35-19.48,2.3-1.59,5.65-2.32,8.24-1.56,2.19.63,3.83,2.32,3.85,5.42.01,2.49-1.27,4.83-2.9,6.72-3.62,4.17-9.53,9.55-15.54,8.9ZM433.95,54.15c-2.52,1.48-5.5,2.09-8.45,2.32-6.98.53-14.16-1.02-20.07-4.65-2.67-1.64-6.87-5.13-4.41-8.48.57-.78,1.38-1.38,2.2-1.91,4.92-3.19,11.07-4.56,16.94-3.77s11.4,3.74,15.23,8.11c.97,1.11,1.87,2.41,1.87,3.86,0,1.83-1.45,3.38-3.05,4.37-.09.05-.17.11-.26.16Z"/>
+    </defs>
+  </svg>
+
+  <script src="js/guests.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
