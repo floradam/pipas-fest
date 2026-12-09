@@ -1,0 +1,7 @@
+{
+  "name": "pipas-fest",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

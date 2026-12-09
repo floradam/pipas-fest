@@ -1,7 +1,7 @@
 # Pipas Fest — sito del matrimonio-festival
 
 Sito statico, zero dipendenze: `index.html` + `css/styles.css` + `js/main.js`.
-Si pubblica caricando la cartella così com'è su Netlify, Vercel, GitHub Pages o qualunque hosting statico.
+Su Netlify, il comando `npm run build` copia i file pubblici in `dist/`. Usa `dist` come directory di pubblicazione e lascia la directory base alla radice del repository.
 
 ## Anteprima in locale
 
@@ -51,7 +51,7 @@ Il form RSVP manda ogni risposta a `/api/rsvp`. In produzione quell'indirizzo è
    La colonna Gruppo non viene toccata. Perché l'aggiornamento trovi la riga giusta, i nomi in `js/guests.js` devono essere scritti come in Notion.
 
 2. **Integrazione**: su notion.so/my-integrations crea un'integrazione interna e copia la chiave. Poi, dal database, menu `•••` → Connessioni → aggiungi l'integrazione.
-3. **Netlify**: pubblica la cartella su Netlify e in Site settings → Environment variables imposta `NOTION_TOKEN` (la chiave). `NOTION_DATABASE_ID` serve solo se un giorno cambi database.
+3. **Netlify**: distribuisci il repository con le impostazioni di pubblicazione indicate sopra e in Site settings → Environment variables imposta `NOTION_TOKEN` (la chiave). `NOTION_DATABASE_ID` serve solo se un giorno cambi database.
 
 **Provare in locale con Notion vero**: esegui `zsh .claude/set-notion-token-clipboard.sh` dopo aver copiato il token. Da quel momento l'anteprima locale salva su Notion con la stessa funzione di Netlify. Il token resta in `.claude/notion.env`, che non va mai pubblicato. Cancellando quel file si torna al ricevitore di prova.
 
