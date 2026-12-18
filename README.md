@@ -24,6 +24,7 @@ poi apri http://localhost:4195 (oppure qualunque altro server statico, es. `pyth
 | **Data** | se cambia: cerca `29` in `index.html`, aggiorna `data-countdown`, il file `.ics` e il link Google Calendar. |
 | **Orari nel calendario** | `assets/pipas-fest.ics` (bottone "Salva nel calendario") e il link Google Calendar nella card Data usano 16:00–02:00 del 21–22 maggio 2027, ora italiana (in UTC: `20270521T140000Z` / `20270522T000000Z`). Se cambia l'orario aggiorna entrambi e il `data-countdown`. Il file include un promemoria una settimana prima. |
 | **Link del banner line-up** | `index.html`, `<a class="banner" href="#lineup">` → quando la scaletta è pronta puntalo alla pagina/PDF della line-up. |
+| **Anteprima del link** | `assets/og-image.jpg` (1200×630): l'immagine che appare quando il link viene condiviso su WhatsApp, Telegram e social. Nell'`index.html` i tag `og:image` usano l'indirizzo completo `https://pipasfest.netlify.app/…`: se cambia il dominio, aggiornali. WhatsApp tiene in memoria le anteprime già viste, quindi un cambio d'immagine può comparire in ritardo. |
 
 ## Font
 
