@@ -12,7 +12,6 @@ window.PIPAS_GUESTS = [
   "Alberto Mura",
   "Alessandro Barbaro",
   "Alessia Migliaccio",
-  "Alessia Molinaro",
   "Alessio Franzese",
   "Alfonso Tarallo",
   "Alice Milo",
@@ -25,8 +24,7 @@ window.PIPAS_GUESTS = [
   "Bruno Del Prete",
   "Camilla Esposito",
   "Carolina Trocchia",
-  "Chiara Ricciardi",
-  "Chiara tattoo",
+  "Chiara Ricciardi"
   "Ciro Montella",
   "Daniela Carleo",
   "Dario Pezzella",
