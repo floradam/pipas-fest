@@ -47,6 +47,7 @@ window.PIPAS_GUESTS = [
   "Ivan Scandurra",
   "Lavinia Falcinelli",
   "Letizia Granata",
+  "Lorenza Vitale",
   "Luca Colozzi",
   "Luca Palmese",
   "Ludovica Marte",
