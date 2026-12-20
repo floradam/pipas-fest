@@ -10,7 +10,7 @@
    ========================================================= */
 window.PIPAS_GUESTS = [
   "Alberto Mura",
-  "Alessandro",
+  "Alessandro Barbaro",
   "Alessia Migliaccio",
   "Alessia Molinaro",
   "Alessio Franzese",
@@ -41,6 +41,7 @@ window.PIPAS_GUESTS = [
   "Filomena Parolisi",
   "Flavio Lombardi",
   "Gianni Guacci",
+  "Giovanni Monaco",
   "Giselle Katics",
   "Irene Bardi",
   "Ivan Scandurra",
@@ -71,7 +72,7 @@ window.PIPAS_GUESTS = [
   "Regina Verde",
   "Roberta Albanese",
   "Roberto Montalto",
-  "Romina",
+  "Romina Mateina",
   "Sarah Diana",
   "Stefano Giacobbe",
   "Tiago Pereira",
