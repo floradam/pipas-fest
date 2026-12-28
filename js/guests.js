@@ -20,6 +20,7 @@ window.PIPAS_GUESTS = [
   "Anna Barra",
   "Antonio Mennillo",
   "Arianna Festa",
+  "Aurora Farnuso",
   "Benedetta Cordone",
   "Beniamino Gentile",
   "Bruno Del Prete",
