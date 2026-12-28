@@ -21,6 +21,7 @@ window.PIPAS_GUESTS = [
   "Antonio Mennillo",
   "Arianna Festa",
   "Benedetta Cordone",
+  "Beniamino Gentile",
   "Bruno Del Prete",
   "Camilla Esposito",
   "Carolina Trocchia",
