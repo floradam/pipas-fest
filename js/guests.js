@@ -26,7 +26,7 @@ window.PIPAS_GUESTS = [
   "Bruno Del Prete",
   "Camilla Esposito",
   "Carolina Trocchia",
-  "Chiara Ricciardi"
+  "Chiara Ricciardi",
   "Ciro Montella",
   "Daniela Carleo",
   "Dario Pezzella",
